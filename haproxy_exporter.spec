@@ -4,8 +4,8 @@
 
 Name: haproxy_exporter
 Version: 0.15.0
-Release: 1%{?dist}
-Summary: This is a simple server that scrapes HAProxy stats and exports them via HTTP for Prometheus consumption.
+Release: 2%{?dist}
+Summary: Prometheus exporter for HAProxy metrics
 License: ASL 2.0
 URL:     https://github.com/prometheus/haproxy_exporter
 
@@ -54,5 +54,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Wed Apr 08 2026 Ivan Garcia <igarcia@cloudox.org> - 0.15.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.15.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Wed Apr 08 2026 Ivan Garcia <igarcia@cloudox.org> - 0.15.0-1
 - Initial packaging for the 0.15.0 branch
